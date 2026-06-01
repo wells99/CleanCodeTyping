@@ -1,0 +1,5 @@
+{
+  "titulo": "1. Guard Clauses (Retorno Antecipado)",
+  "descricao": "Evite aninhamentos desnecessários (if/else) resolvendo os casos inválidos logo no início da função.",
+  "codigo": "function sacar(conta, valor) {\n  if (!conta) return 'Conta inválida';\n  if (valor <= 0) return 'Valor inválido';\n  if (conta.saldo < valor) return 'Saldo insuficiente';\n\n  conta.saldo -= valor;\n  return 'Saque realizado';\n}"
+}

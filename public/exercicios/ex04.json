@@ -1,0 +1,5 @@
+{
+  "titulo": "4. Parâmetros Padrão (Default Parameters)",
+  "descricao": "Evite checagens manuais de valores indefinidos atribuindo valores padrão diretamente na assinatura da função.",
+  "codigo": "function configurarPerfil(usuario, tema = 'escuro', notificacoes = true) {\n  return {\n    nome: usuario.nome,\n    temaEscolhido: tema,\n    alertasAtivos: notificacoes,\n    dataAtualizacao: new Date()\n  };\n}"
+}

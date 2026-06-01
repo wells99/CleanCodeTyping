@@ -1,0 +1,5 @@
+{
+  "titulo": "8. Retornos Booleanos Diretos",
+  "descricao": "Devolva o resultado da expressão lógica diretamente, eliminando estruturas if/else redundantes para valores booleanos.",
+  "codigo": "function isMaiorDeIdade(idade) {\n  return idade >= 18;\n}\n\nfunction possuiAcessoPremium(usuario) {\n  return usuario.plano === 'premium' && usuario.ativo;\n}"
+}

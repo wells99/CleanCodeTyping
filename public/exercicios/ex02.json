@@ -1,0 +1,5 @@
+{
+  "titulo": "2. Nomes Descritivos",
+  "descricao": "Substitua variáveis genéricas por nomes que revelem sua intenção. Um bom código deve ser lido quase como um texto.",
+  "codigo": "function calcularDataExpiracao(dataCriacao, diasParaExpirar) {\n  const milissegundosPorDia = 86400000;\n  const tempoAdicional = diasParaExpirar * milissegundosPorDia;\n  const dataExpiracao = new Date(dataCriacao.getTime() + tempoAdicional);\n\n  return dataExpiracao;\n}"
+}

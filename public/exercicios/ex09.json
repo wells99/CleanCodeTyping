@@ -1,0 +1,5 @@
+{
+  "titulo": "9. Object Literal (Dicionários) vs Switch",
+  "descricao": "Use objetos simples para mapear valores. É mais limpo, mais fácil de ler e mais performático que um switch gigante.",
+  "codigo": "function obterStatusDoPedido(codigo) {\n  const statusMap = {\n    'P': 'Pendente',\n    'A': 'Aprovado',\n    'C': 'Cancelado',\n    'E': 'Enviado'\n  };\n\n  return statusMap[codigo] || 'Status desconhecido';\n}"
+}

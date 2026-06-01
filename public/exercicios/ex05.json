@@ -1,0 +1,5 @@
+{
+  "titulo": "5. Template Literals",
+  "descricao": "Use crases para interpolar strings e variáveis de forma elegante, abandonando a velha concatenação com o sinal de mais.",
+  "codigo": "function gerarMensagemBoasVindas(nome, plano) {\n  const precoFinal = plano.preco - plano.desconto;\n  \n  return `Olá, ${nome}! Bem-vindo ao plano ${plano.nome}. O valor mensal é de R$ ${precoFinal}.`;\n}"
+}

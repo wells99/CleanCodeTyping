@@ -1,0 +1,5 @@
+{
+  "titulo": "10. Optional Chaining",
+  "descricao": "Acesse propriedades profundas de objetos com o operador '?.' para evitar quebras se algum dado no caminho for nulo ou indefinido.",
+  "codigo": "function obterCepDoUsuario(usuario) {\n  const cep = usuario?.endereco?.cep;\n  \n  return cep || 'CEP não cadastrado';\n}\n\nfunction dispararNotificacao(app) {\n  app.notificar?.('Usuário online');\n}"
+}

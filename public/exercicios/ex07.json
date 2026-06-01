@@ -1,0 +1,5 @@
+{
+  "titulo": "7. Eliminando \"Magic Numbers\"",
+  "descricao": "Substitua números sem contexto soltos no código por constantes maiúsculas com nomes explicativos.",
+  "codigo": "const LIMITE_TENTATIVAS = 3;\nconst DESCONTO_MAXIMO = 0.2;\n\nfunction processarLogin(tentativas) {\n  if (tentativas >= LIMITE_TENTATIVAS) {\n    return 'Conta bloqueada por excesso de tentativas';\n  }\n  return 'Tentativa autorizada';\n}"
+}

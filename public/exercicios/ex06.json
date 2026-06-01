@@ -1,0 +1,5 @@
+{
+  "titulo": "6. O Poder do Map e Filter",
+  "descricao": "Troque laços for complexos e variáveis mutáveis por métodos funcionais que expressam claramente o que está sendo feito.",
+  "codigo": "function obterNomesDeClientesAtivos(clientes) {\n  return clientes\n    .filter(cliente => cliente.ativo === true)\n    .map(cliente => cliente.nome.toUpperCase());\n}"
+}

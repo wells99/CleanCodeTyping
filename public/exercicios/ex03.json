@@ -1,0 +1,5 @@
+{
+  "titulo": "3. Desestruturação (Destructuring)",
+  "descricao": "Extraia dados de objetos de forma direta. Isso reduz a repetição de código e deixa o escopo das variáveis muito mais claro.",
+  "codigo": "function processarPagamento(fatura) {\n  const { id, valorTotal, cliente } = fatura;\n  const { nome, email } = cliente;\n\n  enviarRecibo(email, nome, valorTotal);\n  atualizarStatus(id, 'pago');\n}"
+}
